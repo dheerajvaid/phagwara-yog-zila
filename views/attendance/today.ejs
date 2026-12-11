@@ -271,7 +271,7 @@
 
      <!-- Name + Count -->
 <div>
-  <% if (attendance.monthlyCount === topCount) { %>
+  <% if (attendance.monthlyCount >= Math.floor(topCount * 0.90)) { %>
     <span class="text-primary fw-bold"><%= attendance.saadhak.name %></span>-<span style="
       position:relative;
       display:inline-block;
